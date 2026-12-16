@@ -1,0 +1,50 @@
+{
+  "brand": "Dino Can Bake",
+  "products": [
+    {
+      "title": "Peanut Butter (Jar) \u2013 Dino Can Bake",
+      "url": "https://madebynaturelb.com/shop/peanut-butter-jar-dino-can-bake/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/3122667089-scaled.jpg",
+      "price": "8.00",
+      "file": "peanut-butter-jar-dino-can-bake.jpg"
+    },
+    {
+      "title": "Chocolate Spread (Jar) \u2013 Dino Can Bake",
+      "url": "https://madebynaturelb.com/shop/chocolate-spread-jar-dino-can-bake/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/3122661943-1-scaled.jpg",
+      "price": "6.00",
+      "file": "chocolate-spread-jar-dino-can-bake.jpg"
+    },
+    {
+      "title": "Tofu (Pcs) \u2013 Dino Can Bake",
+      "url": "https://madebynaturelb.com/shop/tofu-pcs-dino-can-bake/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/3554892528.jpg",
+      "price": "3.00",
+      "file": "tofu-pcs-dino-can-bake.jpg"
+    },
+    {
+      "title": "Labneh Almond Cashew (Jar) \u2013 Dino Can Bake",
+      "url": "https://madebynaturelb.com/shop/labneh-almond-cashew-jar-dino-can-bake/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/3480560491-1-scaled.jpg",
+      "price": "4.00",
+      "file": "labneh-almond-cashew-jar-dino-can-bake.jpg"
+    },
+    {
+      "title": "Kebbeh (Pcs) \u2013 Dino Can Bake",
+      "url": "https://madebynaturelb.com/shop/kebbeh-pcs-dino-can-bake/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/3554892020-1-scaled.jpg",
+      "price": "4.00",
+      "file": "kebbeh-pcs-dino-can-bake.jpg"
+    },
+    {
+      "title": "Granola Crumble (Jar) \u2013 Dino Can Bake",
+      "url": "https://madebynaturelb.com/shop/granola-crumble-jar-dino-can-bake/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/3554881353-1-scaled.jpg",
+      "price": "8.00",
+      "file": "granola-crumble-jar-dino-can-bake.jpg"
+    }
+  ],
+  "currency": "USD",
+  "checked": "2026-12-16",
+  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=dino-can-bake-2"
+}
