@@ -1,50 +1,122 @@
 {
   "brand": "Dino Can Bake",
+  "contactMode": "marketplace",
+  "phone": "",
+  "displayPhone": "",
+  "instagram": "",
+  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=dino-can-bake-2",
+  "category": "Kitchen shelf",
+  "tagline": "Start with a spoon",
+  "intro": "Pair a jar of peanut butter with granola crumble, or try almond cashew labneh for a savoury start.",
+  "about": "Dino Can Bake offers spreads, savoury and breakfast, made in Lebanon. Every product is listed on Made by Nature, ready to order.",
+  "hours": "",
+  "hero": "/images/peanut-butter-jar-dino-can-bake.jpg",
+  "story": "/images/chocolate-spread-jar-dino-can-bake.jpg",
+  "galleryImages": [],
   "products": [
     {
-      "title": "Peanut Butter (Jar) \u2013 Dino Can Bake",
-      "url": "https://madebynaturelb.com/shop/peanut-butter-jar-dino-can-bake/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/3122667089-scaled.jpg",
-      "price": "8.00",
-      "file": "peanut-butter-jar-dino-can-bake.jpg"
+      "id": "peanut-butter-jar",
+      "name": "Peanut Butter (Jar)",
+      "collection": "Spreads",
+      "audience": "Discover",
+      "family": "",
+      "description": "Peanut Butter (Jar), from Dino Can Bake. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 8.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/peanut-butter-jar-dino-can-bake.jpg"
+      ],
+      "source": "https://madebynaturelb.com/shop/peanut-butter-jar-dino-can-bake/"
     },
     {
-      "title": "Chocolate Spread (Jar) \u2013 Dino Can Bake",
-      "url": "https://madebynaturelb.com/shop/chocolate-spread-jar-dino-can-bake/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/3122661943-1-scaled.jpg",
-      "price": "6.00",
-      "file": "chocolate-spread-jar-dino-can-bake.jpg"
+      "id": "chocolate-spread-jar",
+      "name": "Chocolate Spread (Jar)",
+      "collection": "Spreads",
+      "audience": "Discover",
+      "family": "",
+      "description": "Chocolate Spread (Jar), from Dino Can Bake. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 6.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/chocolate-spread-jar-dino-can-bake.jpg"
+      ],
+      "source": "https://madebynaturelb.com/shop/chocolate-spread-jar-dino-can-bake/"
     },
     {
-      "title": "Tofu (Pcs) \u2013 Dino Can Bake",
-      "url": "https://madebynaturelb.com/shop/tofu-pcs-dino-can-bake/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/3554892528.jpg",
-      "price": "3.00",
-      "file": "tofu-pcs-dino-can-bake.jpg"
+      "id": "tofu-pcs",
+      "name": "Tofu (Pcs)",
+      "collection": "Savoury",
+      "audience": "Discover",
+      "family": "",
+      "description": "Tofu (Pcs), from Dino Can Bake. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 3.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/tofu-pcs-dino-can-bake.jpg"
+      ],
+      "source": "https://madebynaturelb.com/shop/tofu-pcs-dino-can-bake/"
     },
     {
-      "title": "Labneh Almond Cashew (Jar) \u2013 Dino Can Bake",
-      "url": "https://madebynaturelb.com/shop/labneh-almond-cashew-jar-dino-can-bake/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/3480560491-1-scaled.jpg",
-      "price": "4.00",
-      "file": "labneh-almond-cashew-jar-dino-can-bake.jpg"
+      "id": "labneh-almond-cashew-jar",
+      "name": "Labneh Almond Cashew (Jar)",
+      "collection": "Spreads",
+      "audience": "Discover",
+      "family": "",
+      "description": "Labneh Almond Cashew (Jar), from Dino Can Bake. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 4.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/labneh-almond-cashew-jar-dino-can-bake.jpg"
+      ],
+      "source": "https://madebynaturelb.com/shop/labneh-almond-cashew-jar-dino-can-bake/"
     },
     {
-      "title": "Kebbeh (Pcs) \u2013 Dino Can Bake",
-      "url": "https://madebynaturelb.com/shop/kebbeh-pcs-dino-can-bake/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/3554892020-1-scaled.jpg",
-      "price": "4.00",
-      "file": "kebbeh-pcs-dino-can-bake.jpg"
+      "id": "kebbeh-pcs",
+      "name": "Kebbeh (Pcs)",
+      "collection": "Savoury",
+      "audience": "Discover",
+      "family": "",
+      "description": "Kebbeh (Pcs), from Dino Can Bake. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 4.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/kebbeh-pcs-dino-can-bake.jpg"
+      ],
+      "source": "https://madebynaturelb.com/shop/kebbeh-pcs-dino-can-bake/"
     },
     {
-      "title": "Granola Crumble (Jar) \u2013 Dino Can Bake",
-      "url": "https://madebynaturelb.com/shop/granola-crumble-jar-dino-can-bake/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/3554881353-1-scaled.jpg",
-      "price": "8.00",
-      "file": "granola-crumble-jar-dino-can-bake.jpg"
+      "id": "granola-crumble-jar",
+      "name": "Granola Crumble (Jar)",
+      "collection": "Breakfast",
+      "audience": "Discover",
+      "family": "",
+      "description": "Granola Crumble (Jar), from Dino Can Bake. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 8.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/granola-crumble-jar-dino-can-bake.jpg"
+      ],
+      "source": "https://madebynaturelb.com/shop/granola-crumble-jar-dino-can-bake/"
     }
   ],
-  "currency": "USD",
-  "checked": "2026-12-16",
-  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=dino-can-bake-2"
+  "services": [],
+  "branches": []
 }
